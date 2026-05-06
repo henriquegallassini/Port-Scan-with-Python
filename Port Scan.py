@@ -11,9 +11,3 @@ for port in ports:
     else:
         print(f"Port {port} is closed")
         client.close()
-
-
-
-
-
-        
